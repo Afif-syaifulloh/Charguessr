@@ -1,0 +1,129 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create New Character</title>
+</head>
+<body>
+    <h1>Create New Character</h1>
+    <form action="{{ url_for('create_character') }}" method="POST">
+        <div>
+            <label for="name">Character Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter character name" required>
+        </div>
+        <div>
+            <label for="description">Character Description:</label>
+            <textarea id="description" name="description" placeholder="Enter character description" required></textarea>
+        </div>
+        <button type="submit">Create Character</button>
+    </form>
+    <br>
+    <a href="{{ url_for('index') }}">Back to Game</a>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create New Character</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+        line-height: 1.6;
+      }
+      form {
+        max-width: 500px;
+        margin: auto;
+      }
+      label {
+        font-weight: bold;
+        display: block;
+        margin-top: 15px;
+      }
+      input,
+      textarea,
+      button {
+        width: 100%;
+        padding: 10px;
+        margin-top: 5px;
+      }
+      button {
+        background-color: #007bff;
+        color: white;
+        border: none;
+        cursor: pointer;
+        margin-top: 20px;
+      }
+      button:hover {
+        background-color: #0056b3;
+      }
+      a {
+        text-decoration: none;
+        color: #007bff;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Create New Character</h1>
+    <form method="POST">
+      <label for="name">Nama Karakter:</label>
+      <input
+        type="text"
+        id="name"
+        name="name"
+        placeholder="Masukkan nama karakter"
+        required
+      />
+
+      <label for="description">Deskripsi Karakter:</label>
+      <textarea
+        id="description"
+        name="description"
+        rows="5"
+        placeholder="Deskripsi singkat tentang karakter"
+        required
+      ></textarea>
+
+      <label for="category">Kategori (contoh: artis, atlet, dll):</label>
+      <input
+        type="text"
+        id="category"
+        name="category"
+        placeholder="Masukkan kategori karakter"
+        required
+      />
+
+      <label for="context">Konteks (contoh: film, olahraga, dll):</label>
+      <input
+        type="text"
+        id="context"
+        name="context"
+        placeholder="Konteks di mana karakter dikenal"
+        required
+      />
+
+      <label for="trait"
+        >Ciri khas (contoh: rambut merah, gaya bicara, dll):</label
+      >
+      <input
+        type="text"
+        id="trait"
+        name="trait"
+        placeholder="Masukkan ciri khas karakter"
+        required
+      />
+
+      <button type="submit">Buat Karakter</button>
+    </form>
+
+    <br />
+    <p><a href="{{ url_for('index') }}">← Back to Game</a></p>
+  </body>
+</html>

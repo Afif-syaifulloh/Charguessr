@@ -1,0 +1,312 @@
+[
+    {
+        "name": "Cristiano Ronaldo",
+        "description": "Pemain Sepak Bola",
+        "questions": [
+            {
+                "question": "Apakah karakter ini seorang pemain sepak bola terkenal?",
+                "weight": 25,
+                "answer": "yes"
+            },
+            {
+                "question": "apakah dia memiliki nomer punngung 7",
+                "answer": "y",
+                "weight": 25
+            }
+        ]
+    },
+    {
+        "name": "Elon Musk",
+        "description": "Pengusaha & CEO Tesla",
+        "questions": [
+            {
+                "question": "Apakah karakter ini pengusaha terkenal?",
+                "weight": 25,
+                "answer": "yes"
+            }
+        ]
+    },
+    {
+        "name": "Albert Einstein",
+        "description": "Fisikawan Terkenal",
+        "questions": [
+            {
+                "question": "Apakah karakter ini seorang fisikawan terkenal?",
+                "weight": 25,
+                "answer": "yes"
+            }
+        ]
+    },
+    {
+        "name": "Ariana Grande",
+        "description": "Penyanyi & Aktris",
+        "questions": [
+            {
+                "question": "Apakah karakter ini seorang penyanyi terkenal?",
+                "weight": 25,
+                "answer": "yes"
+            }
+        ]
+    },
+    {
+        "name": "Taylor Swift",
+        "description": "Penyanyi & Penulis Lagu",
+        "questions": [
+            {
+                "question": "Apakah karakter ini seorang penyanyi terkenal?",
+                "weight": 25,
+                "answer": "yes"
+            }
+        ]
+    },
+    {
+        "name": "Barack Obama",
+        "description": "Mantan Presiden Amerika Serikat",
+        "questions": [
+            {
+                "question": "Apakah karakter ini mantan Presiden Amerika Serikat?",
+                "weight": 25,
+                "answer": "yes"
+            }
+        ]
+    },
+    {
+        "name": "Dwayne 'The Rock' Johnson",
+        "description": "Aktor & Mantan Pegulat Profesional",
+        "questions": [
+            {
+                "question": "Apakah karakter ini seorang aktor terkenal?",
+                "weight": 25,
+                "answer": "yes"
+            }
+        ]
+    },
+    {
+        "name": "Vladimir Putin",
+        "description": "Presiden Rusia",
+        "questions": [
+            {
+                "question": "Apakah karakter ini seorang pemimpin negara?",
+                "weight": 25,
+                "answer": "yes"
+            }
+        ]
+    },
+    {
+        "name": "Bill Gates",
+        "description": "Pengusaha & Filantropis",
+        "questions": [
+            {
+                "question": "Apakah karakter ini seorang pengusaha terkenal?",
+                "weight": 25,
+                "answer": "yes"
+            }
+        ]
+    },
+    {
+        "name": "Emma Watson",
+        "description": "Aktris & Aktivis",
+        "questions": [
+            {
+                "question": "Apakah karakter ini seorang aktris terkenal?",
+                "weight": 25,
+                "answer": "yes"
+            }
+        ]
+    },
+    {
+        "name": "Justin Bieber",
+        "description": "Penyanyi & Penulis Lagu",
+        "questions": [
+            {
+                "question": "Apakah karakter ini seorang penyanyi terkenal?",
+                "weight": 25,
+                "answer": "yes"
+            }
+        ]
+    },
+    {
+        "name": "jokowi",
+        "description": "presiden indonesia",
+        "category": "presiden",
+        "context": "berkuasa",
+        "trait": "gaya bicara halus",
+        "questions": [
+            {
+                "question": "Apakah karakter ini seorang presiden?",
+                "answer": "yes",
+                "weight": 10
+            },
+            {
+                "question": "Apakah karakter ini sering tampil di berkuasa?",
+                "answer": "yes",
+                "weight": 10
+            },
+            {
+                "question": "Apakah karakter ini memiliki ciri khas gaya bicara halus?",
+                "answer": "yes",
+                "weight": 10
+            },
+            {
+                "question": "apakah dia memiliki anak seorang wakil presiden?",
+                "answer": "y",
+                "weight": 25
+            },
+            {
+                "question": "Sudah pensiun",
+                "answer": "Yes",
+                "weight": 25
+            }
+        ]
+    },
+    {
+        "name": "upin",
+        "description": "kembar 2",
+        "category": "durian runtuh",
+        "context": "film",
+        "trait": "botak",
+        "questions": [
+            {
+                "question": "Apakah karakter ini seorang durian runtuh?",
+                "answer": "yes",
+                "weight": 10
+            },
+            {
+                "question": "Apakah karakter ini sering tampil di film?",
+                "answer": "yes",
+                "weight": 10
+            },
+            {
+                "question": "Apakah karakter ini memiliki ciri khas botak?",
+                "answer": "yes",
+                "weight": 10
+            },
+            {
+                "question": "apakah karakter ini memiliki rambut cuma 1 helai",
+                "answer": "y",
+                "weight": 25
+            },
+            {
+                "question": "apakah dia seorang kakak",
+                "answer": "y",
+                "weight": 25
+            },
+            {
+                "question": "apakah dia memiliki saudara kembar",
+                "answer": "Yes",
+                "weight": 25
+            }
+        ]
+    },
+    {
+        "name": "ipin",
+        "description": "kembar 2",
+        "category": "durian runtuh",
+        "context": "film",
+        "trait": "pake baju i",
+        "questions": [
+            {
+                "question": "Apakah karakter ini seorang durian runtuh?",
+                "answer": "yes",
+                "weight": 10
+            },
+            {
+                "question": "Apakah karakter ini sering tampil di film?",
+                "answer": "yes",
+                "weight": 10
+            },
+            {
+                "question": "Apakah karakter ini memiliki ciri khas pake baju i?",
+                "answer": "yes",
+                "weight": 10
+            },
+            {
+                "question": "apkah dia suka ayam",
+                "answer": "y",
+                "weight": 25
+            },
+            {
+                "question": "apakah dia seorang adik?",
+                "answer": "y",
+                "weight": 25
+            }
+        ]
+    },
+    {
+        "name": "Lionel messi",
+        "description": "memiliki rival",
+        "category": "pemain sepakbola ",
+        "context": "sepakbola",
+        "trait": "jago bermain bola",
+        "questions": [
+            {
+                "question": "Apakah karakter ini seorang pemain sepakbola ?",
+                "answer": "yes",
+                "weight": 10
+            },
+            {
+                "question": "Apakah karakter ini sering tampil di sepakbola?",
+                "answer": "yes",
+                "weight": 10
+            },
+            {
+                "question": "Apakah karakter ini memiliki ciri khas jago bermain bola?",
+                "answer": "yes",
+                "weight": 10
+            },
+            {
+                "question": "apakah karakter ini ikut dalam timnas argentina",
+                "answer": "y",
+                "weight": 25
+            }
+        ]
+    },
+    {
+        "name": "Graidvel",
+        "description": "Main Instagram",
+        "category": "Mahasiswa",
+        "context": "Mahasiswa Binus",
+        "trait": "Gayanya slengean",
+        "questions": [
+            {
+                "question": "Apakah karakter ini seorang Mahasiswa?",
+                "answer": "yes",
+                "weight": 10
+            },
+            {
+                "question": "Apakah karakter ini sering tampil di Mahasiswa Binus?",
+                "answer": "yes",
+                "weight": 10
+            },
+            {
+                "question": "Apakah karakter ini memiliki ciri khas Gayanya slengean?",
+                "answer": "yes",
+                "weight": 10
+            }
+        ]
+    },
+    {
+        "name": "Batman",
+        "description": "hero gotham city",
+        "category": "DC",
+        "context": "film",
+        "trait": "kelelawar",
+        "questions": [
+            {
+                "question": "Apakah karakter ini seorang DC?",
+                "answer": "yes",
+                "weight": 10
+            },
+            {
+                "question": "Apakah karakter ini sering tampil di film?",
+                "answer": "yes",
+                "weight": 10
+            },
+            {
+                "question": "Apakah karakter ini memiliki ciri khas kelelawar?",
+                "answer": "yes",
+                "weight": 10
+            }
+        ]
+    }
+]

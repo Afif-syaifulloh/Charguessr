@@ -1,0 +1,180 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tebakan Karakter</title>
+</head>
+<style>
+    body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #a0c4ff;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    background-color: #bdb2ff;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.question-box {
+    background-color: #ffadad;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.question-box h1 {
+    background-color: #ffafcc;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.question-box p {
+    background-color: #ffd6a5;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.question-box button {
+    background-color: #ffafcc;
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.question-box button:hover {
+    background-color: #ffcad4;
+}
+
+.question-box a {
+    color: #ff6961;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.question-box a:hover {
+    text-decoration: underline;
+}
+
+</style>
+<body>
+    <h1>Apakah karakter yang kamu maksud {{ guessed_character }}?</h1>
+
+    {% if message %}
+        <p>{{ message }}</p>
+    {% endif %}
+
+    <form method="POST">
+        <button type="submit" name="correct" value="yes">Ya, itu benar!</button>
+        <button type="submit" name="correct" value="no">Tidak, itu salah.</button>
+    </form>
+
+    <br>
+    <a href="{{ url_for('reset') }}">Kembali ke halaman utama</a>
+</body>
+</html>
+ -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tebakan Karakter</title>
+  </head>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      /* background-color: #ec7e4b; */
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      background-color: #d9e6f3;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    .question-box {
+      background-color: #d9e6f3;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .question-box h1 {
+      /* background-color: #2b64d5; */
+      padding: 10px;
+      border-radius: 5px;
+      margin-bottom: 20px;
+      font-weight: bold;
+    }
+
+    .question-box p {
+      padding: 10px;
+      border-radius: 5px;
+      margin-bottom: 20px;
+    }
+
+    .question-box button {
+      background-color: #2daaed;
+      border: none;
+      padding: 10px 20px;
+      margin: 5px;
+      border-radius: 5px;
+      cursor: pointer;
+
+      font-weight: bold;
+    }
+
+    .question-box button:hover {
+      background-color: #97dbff;
+    }
+
+    .question-box a {
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .question-box a:hover {
+      text-decoration: underline;
+    }
+  </style>
+  <body>
+    <div class="container">
+      <div class="question-box">
+        <h1>Apakah karakter yang kamu maksud {{ guessed_character }}?</h1>
+        {% if message %}
+        <p>{{ message }}</p>
+        {% endif %}
+        <form method="POST">
+          <button type="submit" name="correct" value="yes">
+            Ya, itu benar!
+          </button>
+          <button type="submit" name="correct" value="no">
+            Tidak, itu salah.
+          </button>
+        </form>
+        <a href="{{ url_for('reset') }}">Kembali ke halaman utama</a>
+      </div>
+    </div>
+  </body>
+</html>

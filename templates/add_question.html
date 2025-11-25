@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Add Question to Character</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      background-color: d9e6f3;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    .question-box {
+      background-color: #d9e6f3;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .question-box h1 {
+      padding: 10px;
+      border-radius: 5px;
+      margin-bottom: 20px;
+      font-weight: bold;
+    }
+
+    .form-group {
+      padding: 5px;
+      border-radius: 5px;
+      margin-bottom: 20px;
+      padding-right: 28px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    .form-group input {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    .question-box button {
+      background-color: #2daaed;
+      border: none;
+      padding: 10px 20px;
+      margin: 5px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .question-box button:hover {
+      background-color: #6ac5f7;
+    }
+
+    .question-box a {
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .question-box a:hover {
+      text-decoration: underline;
+    }
+  </style>
+  <body>
+    <div class="container">
+      <div class="question-box">
+        <h1>Add a New Question for Character: {{ character_name }}</h1>
+        <form
+          action="{{ url_for('add_question', character_name=character_name) }}"
+          method="POST"
+        >
+          <div class="form-group">
+            <label for="question">New Question:</label>
+            <input
+              type="text"
+              id="question"
+              name="question"
+              placeholder="Enter the question"
+              required
+            />
+          </div>
+          <input type="hidden" name="answer" value="y" />
+          <!-- Jawaban otomatis 'yes' -->
+          <button type="submit">Add Question</button>
+        </form>
+        {% if message %}
+        <p>{{ message }}</p>
+        {% endif %}
+        <a href="{{ url_for('index') }}">Back to Game</a>
+      </div>
+    </div>
+  </body>
+</html>

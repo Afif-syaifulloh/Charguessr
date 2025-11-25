@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+  background-color: lightblue;
+  align-items: center;
+  margin: 0;
+}
+
+.container {
+  width: 80%;
+  margin: 0 auto;
+  background-color: #d9e6f3;
+  padding: 50px;
+  text-align: center;
+  border-radius: 20px;
+  margin-top: 300px;
+}
+
+h1 {
+  color: red;
+  font-size: 3em;
+  margin-bottom: 30px;
+}
+
+button {
+  background-color: #f08080;
+  color: black;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.5em;
+  cursor: pointer;
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>Selamat datang di CharGuessr</h1>
+  <form action="{{ url_for('index') }}" method="POST">
+    <button type="submit">Mulai Permainan</button>
+</form>
+</form>
+</div>
+</body>
+</html>

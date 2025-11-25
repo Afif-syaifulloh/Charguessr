@@ -1,0 +1,21 @@
+nav {
+    background-color: #565656;
+    padding: 10px;
+    color: aliceblue;
+}
+
+body {
+    background-color: #2691EF;
+}
+
+progress{
+    /* color: rgb(247, 255, 252);     */
+    background-color: rgb(33, 247, 0);
+}
+
+button{
+    border-radius: 20px;
+    padding: 10px;
+    margin-top: 10px;
+    background-color: aquamarine;
+}
